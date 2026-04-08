@@ -1,0 +1,1 @@
+ALTER TABLE `flashcards` ADD `explanation` text DEFAULT '' NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE `documents` ADD `local_file_path` text;

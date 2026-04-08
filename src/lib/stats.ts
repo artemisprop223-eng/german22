@@ -1,0 +1,2 @@
+export const DAILY_WORDS_READ_GOAL = 500;
+export const DAILY_WORDS_PRACTICED_GOAL = 10;
